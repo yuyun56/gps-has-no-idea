@@ -11,6 +11,10 @@ ENTRY = (
     "anymore, I'm just cheerfully narrating your decisions until one "
     "accidentally works."
 )
+# The joke: the GPS has given up on directions and settled into its new
+# job as a calm, chirpy narrator of the driver's choices — still in the
+# exact register a navigation unit uses ("Recalculating\u2026"), still
+# cheerfully confident, and honest about who is really steering now.
 
 
 def validate(text: str) -> bool:
